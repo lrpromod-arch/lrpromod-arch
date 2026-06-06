@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Promod 👋
 
-<!--
-**lrpromod-arch/lrpromod-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 BCA (AI/ML) Student from Bangalore, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Web Developer
+
+🚀 Building modern websites using AI tools
+
+🎯 Goal: Become a successful freelancer and build real-world projects
+
+---
+
+## Skills
+
+### Frontend Development
+- HTML
+- CSS
+- JavaScript
+
+### Tools
+- GitHub
+- VS Code
+- Claude AI
+- ChatGPT
+
+### Learning
+- React
+- Python
+- AI & Machine Learning
+
+---
+
+## Current Projects
+
+🔹 Portfolio Website
+
+🔹 Business Websites
+
+🔹 AI-powered Web Applications
+
+---
+
+## Connect With Me
+
+📍 Bangalore, India
+
+📧 Email: livingofart19@gmail.com
+
+🌐 Portfolio: Coming Soon
