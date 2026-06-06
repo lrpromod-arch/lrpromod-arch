@@ -46,6 +46,6 @@
 
 📍 Bangalore, India
 
-📧 Email: livingofart19@gmail.com
+📧 Email: designbypro19@gmail.com
 
 🌐 Portfolio: Coming Soon
